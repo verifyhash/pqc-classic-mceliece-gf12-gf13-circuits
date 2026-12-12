@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these Classic McEliece GF(2^12)/GF(2^13) circuits, Bristol Fashion netlists, or AVX2 bitsliced kernels, please cite this release."
+title: "Low-AND Zero-NOT Boolean Circuits, Bristol Fashion Netlists, and Constant-Time AVX2 Bitsliced Multipliers/Inverters for NIST Round 4 Classic McEliece (GF(2^12) and GF(2^13))"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/pqc-classic-mceliece-gf12-gf13-circuits"
+keywords:
+  - post-quantum cryptography
+  - Classic McEliece
+  - Goppa codes
+  - finite field inversion
+  - Boolean circuits
+  - Bristol Fashion
+  - AVX2 bitslicing

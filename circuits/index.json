@@ -1,0 +1,68 @@
+{
+  "circuits": [
+    {
+      "slug": "mceliece_gf2_12_mul_sym_42and",
+      "description": "Classic McEliece GF(2^12) = F_2[x]/(x^12 + x^3 + 1) [0x1009] symmetric (U=V) AD=1 multiplier",
+      "inputs": 24,
+      "outputs": 12,
+      "and_gates": 42,
+      "xor_gates": 235,
+      "not_gates": 0,
+      "total_gates": 277,
+      "gate_depth": 21,
+      "and_depth": 1,
+      "slp_file": "circuits/mceliece_gf2_12_mul_sym_42and.slp",
+      "bristol_file": "bristol/mceliece_gf2_12_mul_sym_42and.txt",
+      "slp_sha256": "1ea11d9a2c74e4bc0c0579e84b8ea15da9defc797f30798445a91973cbd432d0",
+      "bristol_sha256": "21e252b35c57e2af936ad5474bbfee8bd3761b472062693801652381918b6068"
+    },
+    {
+      "slug": "mceliece_gf2_12_inv_66and",
+      "description": "Classic McEliece GF(2^12) = F_2[x]/(x^12 + x^3 + 1) [0x1009] tower F_(((2^3)^2)^2) inverter (c6=0x08)",
+      "inputs": 12,
+      "outputs": 12,
+      "and_gates": 66,
+      "xor_gates": 201,
+      "not_gates": 0,
+      "total_gates": 267,
+      "gate_depth": 38,
+      "and_depth": 5,
+      "slp_file": "circuits/mceliece_gf2_12_inv_66and.slp",
+      "bristol_file": "bristol/mceliece_gf2_12_inv_66and.txt",
+      "slp_sha256": "a2ef95c188ae3cc929f68ce04680a89f0aff9c52c9470d203516189e779bd843",
+      "bristol_sha256": "e80b41f02a3a8181133c52e56ccee85261f11ef0c69f9de146b504c02eefcf59"
+    },
+    {
+      "slug": "mceliece_gf2_13_mul_sym_48and",
+      "description": "Classic McEliece GF(2^13) = F_2[x]/(x^13 + x^4 + x^3 + x + 1) [0x201b] symmetric (U=V) AD=1 multiplier",
+      "inputs": 26,
+      "outputs": 13,
+      "and_gates": 48,
+      "xor_gates": 300,
+      "not_gates": 0,
+      "total_gates": 348,
+      "gate_depth": 28,
+      "and_depth": 1,
+      "slp_file": "circuits/mceliece_gf2_13_mul_sym_48and.slp",
+      "bristol_file": "bristol/mceliece_gf2_13_mul_sym_48and.txt",
+      "slp_sha256": "68718d47a382c538869cec7e01dfe91d6d50cb9d2139ad5bf4c077a9bd8ad020",
+      "bristol_sha256": "c54b8f6b31832c9fa025f8b1529aec6e7b7ae43f05a762a1a179761ecbf6bbea"
+    },
+    {
+      "slug": "mceliece_gf2_13_inv_189and",
+      "description": "Classic McEliece GF(2^13) = F_2[x]/(x^13 + x^4 + x^3 + x + 1) [0x201b] trace-conjugated Itoh-Tsujii inverter (189 AND, AD=4)",
+      "inputs": 13,
+      "outputs": 13,
+      "and_gates": 189,
+      "xor_gates": 1173,
+      "not_gates": 0,
+      "total_gates": 1362,
+      "gate_depth": 91,
+      "and_depth": 4,
+      "slp_file": "circuits/mceliece_gf2_13_inv_189and.slp",
+      "bristol_file": "bristol/mceliece_gf2_13_inv_189and.txt",
+      "slp_sha256": "8a4006ce11eeb6cfd04dd072d4c66745dcdc43b967e990fda69fd0386698419a",
+      "bristol_sha256": "b4dbce152b1be86576f2a4d96ed38d6ab6ad544a44a2f99602cb9acbb3a40977"
+    }
+  ]
+}

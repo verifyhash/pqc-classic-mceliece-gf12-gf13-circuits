@@ -1,0 +1,22 @@
+{
+  "title": "Low-AND Zero-NOT Boolean Circuits, Bristol Fashion Netlists, and Constant-Time AVX2 Bitsliced Multipliers/Inverters for NIST Round 4 Classic McEliece (GF(2^12) and GF(2^13))",
+  "upload_type": "software",
+  "description": "Explicit zero-NOT {AND, XOR} Boolean circuits, native Bristol Fashion netlists, plain-text 100%-symmetric (U=V) bilinear tensors, and standalone constant-time C++20 AVX2/portable verifier for NIST Round 4 Classic McEliece fields GF(2^12)/0x1009 and GF(2^13)/0x201b: GF(2^12) tower inverter (66 AND, 201 XOR, 267 total, AD=5, exhaustive 4,096/4,096; -90.8% ANDs and 9.70x AVX2 speedup on i7-14650HX vs PQClean schoolbook vec256_inv), GF(2^12) symmetric multiplier (42 AND, 277 total, AD=1; -70.8% vs PQClean, -46.2% ANDs vs Jain 2026), GF(2^13) trace-conjugated Itoh-Tsujii inverter (189 AND, 1362 total, AD=4, exhaustive 8,192/8,192), GF(2^13) symmetric multiplier (48 AND, 348 total, AD=1; -71.6% vs PQClean, -48.9% ANDs vs Jain 2026), plus bit-exact AD=1 Goppa polynomial multiplication bounds for all 5 Classic McEliece parameter sets (5,334 to 12,240 symmetric ANDs).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "post-quantum cryptography",
+    "Classic McEliece",
+    "GF(2^12)",
+    "GF(2^13)",
+    "Boolean circuits",
+    "Bristol Fashion",
+    "AVX2"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}
